@@ -63,10 +63,9 @@ http://www.princetonnj.gov/bicycle.html http://pjpbac.blogspot.com
 
 ### Relevant OSM tags:
 http://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbicycle_parking
-* "covered=*" Parked bikes are protected from rain.
-* "capacity=*" The number of bikes that can be parked here. (Useful to providing open parking availability).
-
-
+* covered=* - protected from the elements (rain, snow, etc.).
+* capacity=* - number of bikes parking accommodates (useful to providing open parking availability!).
+* surveillance=* - denotes supervised parking via CCTV
 
 
 ***
