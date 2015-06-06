@@ -26,4 +26,4 @@
 
 ### Weather for trip
 * Available when user starts tracking their route.
-* _Suggestion_ local crowd-sourced data - Weather Underground API: http://www.wunderground.com/weather/api/ 
+* _Suggestion_ local crowd-sourced data - Weather Underground API: http://www.wunderground.com/weather/api/
