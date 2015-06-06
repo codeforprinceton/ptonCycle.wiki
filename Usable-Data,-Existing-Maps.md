@@ -10,3 +10,6 @@
 * **Bicycle Parking** (amenity/bicycle_parking/covered)
     * Node: 3426168286 - Firestone Library (PU)
     * Node: 3427545255 - Jones Hall (PU)
+    * Node: 3426168287 | Location: 40.3515925, -74.6605162 - PPL
+* **Bicycle Repair Station**
+    * Node: 3376088142 - Dodge Hall (PU)
