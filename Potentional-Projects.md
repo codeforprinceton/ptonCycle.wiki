@@ -7,7 +7,7 @@
     * Parking spot availability (more or less available on certain days/times in a location?)
     * Parking type (covered, bike lockers, etc.)
     * Traffic issues
-    * Road issues (pot holes, faded bike lanes lines, etc.).
+    * Road issues (pot holes, obstructed bike lanes, etc.).
     * Pedestrian or traffic volume
     * Bike security advisories (theft reports, CCTV locations, etc.)
 
