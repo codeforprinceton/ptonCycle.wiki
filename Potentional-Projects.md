@@ -1,5 +1,5 @@
-### Route suggestion: "Get me to ____."
-* saves previous destinations for user (i.e. "office," "school," etc.)
+### Route data tagging: "Going to ____."
+* buckets the type of route being mapped (i.e. going to school, the office, etc.)
 
 ### Location information
 * Parking locations nearby
