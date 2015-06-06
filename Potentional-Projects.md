@@ -1,4 +1,5 @@
 ### Route planner: "Get me to ____."
+* saves previous destinations for user (i.e. "office," "school," etc.)
 
 ### Nearby points of interest/amenities
 * bike repair shops
