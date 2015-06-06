@@ -13,7 +13,7 @@
 
 ### Route stats and ratings (to share)
 * _Suggestion_
-* StatusElevation (flat vs. hills)
+    * StatusElevation (flat vs. hills)
 * Difficulty ("Beginner" to "Advanced")
 * Estimated time, distance
 * 
