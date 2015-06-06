@@ -1,4 +1,4 @@
-### Route suggestion:_ "Get me to ____."_
+### Route suggestion: "Get me to ____."
 * saves previous destinations for user (i.e. "office," "school," etc.)
 
 ### Location information
