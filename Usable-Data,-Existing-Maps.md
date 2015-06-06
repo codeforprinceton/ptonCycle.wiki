@@ -8,4 +8,4 @@
 
 ## OpenStreetMap > Cycle Map ([link](http://www.openstreetmap.org/#map=15/40.3574/-74.6471&layers=C))
 * **Bicycle Parking** (amenity/bicycle_parking/covered)
-    * Node: 3426168286 
+    * Node: 3426168286 - Firestone Library
