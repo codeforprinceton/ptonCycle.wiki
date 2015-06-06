@@ -21,7 +21,7 @@
 ### Nearby points of interest/amenities
 * bike repair shops
 * bike rental locations
-* _Suggestion_ City Streets shared content
+* _Suggestion_ Cycle Streets shared location pics, etc.
 * _Suggestion_ Instagram link (i.e. image needs "#ptonCycle" tag).
 
 ### Weather for trip
