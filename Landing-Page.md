@@ -6,7 +6,7 @@ This user-powered project collects rider data to be used in future projects for 
 To get started mapping with ptonCycle project, download the app **>>here<<**
 
 ### Princeton Cycling Info
-[Central Princeton Bike Map] (http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part2.pdf)
+**[Central Princeton Bike Map] (http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part2.pdf)**
 * routes and trails
 * bike shop locations
 * safety info
