@@ -12,8 +12,8 @@
 * _Suggestion_ local crowd-sourced data - Weather Underground API: http://www.wunderground.com/weather/api/ 
 
 ### Route stats and ratings (to share)
-* _Suggestion_
-    * StatusElevation (flat vs. hills)
-* Difficulty ("Beginner" to "Advanced")
-* Estimated time, distance
-* 
+* Stats
+    * Elevation ("Flat" vs. "Hills")
+    * Difficulty ("Beginner" to "Advanced")
+    * Estimated time, distance.
+    * Path Type ("Road" vs. "Trail/Off-Road")
