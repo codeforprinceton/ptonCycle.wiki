@@ -11,7 +11,7 @@
     * Pedestrian or traffic volume
     * Bike security advisories (theft reports, CCTV locations, etc.)
 
-### Route stats and ratings (to share)
+### Route stats for reporting
 * Stats
     * Elevation ("Flat" vs. "Hills")
     * Difficulty ("Beginner" to "Advanced")
