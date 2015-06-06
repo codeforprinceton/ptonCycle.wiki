@@ -11,7 +11,9 @@
 * Pull weather info from a 3rd party.
 * _Suggestion_ local crowd-sourced data - Weather Underground API: http://www.wunderground.com/weather/api/ 
 
-### Route stats and ratings (for share)
-* Elevation (flat vs. hills)
+### Route stats and ratings (to share)
+* _Suggestion_
+* StatusElevation (flat vs. hills)
 * Difficulty ("Beginner" to "Advanced")
 * Estimated time, distance
+* 
