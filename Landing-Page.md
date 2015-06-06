@@ -1,11 +1,11 @@
-# Welcome to the ptonCycle project!
+## Welcome to the ptonCycle project!
 
 This user-powered project collects rider data to be used in future projects for traffic planning, bike parking opportunities, and bike lane and trail creation.
 
-## Download the app
+### Download the app
 To get started mapping with ptonCycle project, download the app **>>here<<**
 
-## Princeton Cycling Info
+### Princeton Cycling Info
 For information about cycling in the town of Princeton, see the [Central Princeton Bike Map] (http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part2.pdf)
 
 For more information, see:
