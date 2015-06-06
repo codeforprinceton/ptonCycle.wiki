@@ -25,5 +25,5 @@
 * _Suggestion_ Instagram link (i.e. image needs "#ptonCycle" tag).
 
 ### Weather for trip
-* Pull weather info from a 3rd party.
+* Available when user starts tracking their route.
 * _Suggestion_ local crowd-sourced data - Weather Underground API: http://www.wunderground.com/weather/api/ 
