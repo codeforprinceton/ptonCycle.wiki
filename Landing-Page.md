@@ -9,7 +9,7 @@ For information about cycling in the town of Princeton, see the [Central Princet
 For more information, see:
 * Bike Princeton Community [on Wordpress](https://bikeprinceton.wordpress.com/) | [on Facebook](https://www.facebook.com/bikeprinceton)
 * [Princeton Bicycle and Pedestrian Advisory Committee](http://www.princetonnj.gov/bicycle.html)
-* More Bike Maps:
+* More bike maps:
     * [Greater Princeton Bike Map](http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part1.pdf)
     * [Princeton University Bicycle Map](http://www.princeton.edu/parking/bikemap.html)
     * [TrailLink: Princeton, New Jersey Trails and Maps](http://www.traillink.com/city/princeton-nj-trails.aspx)
