@@ -4,4 +4,5 @@ This user-powered project will collect rider data, traffic and route info, and r
 
 To get started mapping, download the app _here_
 
-For more information about cycling in the town of Princeton visit the webpage for [Princeton Bicycle and Pedestrian Advisory Committee](http://www.princetonnj.gov/bicycle.html)
+For more information about cycling in the town of Princeton, visit:
+* [Princeton Bicycle and Pedestrian Advisory Committee](http://www.princetonnj.gov/bicycle.html)
