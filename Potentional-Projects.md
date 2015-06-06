@@ -3,8 +3,8 @@
 
 ### Nearby points of interest/amenities
 * bike repair shops
-* places offering bike rentals
-* _Suggestion_ City Streets linkage
+* bike rental locations
+* _Suggestion_ City Streets shared content
 * _Suggestion_ Instagram link (i.e. image needs "#ptonCycle" tag).
 
 ### Weather for trip
@@ -18,10 +18,6 @@
     * Estimated time, distance.
     * Path Type ("Road" vs. "Trail/Off-Road")
 
-### Bike Theft Stats
-* Ability to access municipality reports.
-* Is this a good place to leave your bike?
-
 ### Location Information
 * Parking locations nearby
 * Reporting
@@ -29,3 +25,4 @@
     * Traffic issues
     * Road issues (pot holes, faded bike lanes lines, etc.).
     * Pedestrian or traffic volume
+    * Bike security advisories (theft reports, CCTV locations, etc.)
