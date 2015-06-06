@@ -5,6 +5,7 @@
 * Parking locations nearby
 * Reporting
     * Parking spot availability (more or less available on certain days/times in a location?)
+    * Parking type (covered, bike lockers, etc.)
     * Traffic issues
     * Road issues (pot holes, faded bike lanes lines, etc.).
     * Pedestrian or traffic volume
