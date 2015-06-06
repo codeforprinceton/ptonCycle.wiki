@@ -8,7 +8,7 @@ To get started mapping with ptonCycle project, download the app **>>here<<**
 ### Princeton Cycling Info
 For info about cycling in the town of Princeton, see the [Central Princeton Bike Map] (http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part2.pdf)
 
-More:
+_More_:
 * Bike Princeton Community [on Wordpress](https://bikeprinceton.wordpress.com/) | [on Facebook](https://www.facebook.com/bikeprinceton)
 * [Princeton Bicycle and Pedestrian Advisory Committee](http://www.princetonnj.gov/bicycle.html)
 * More bike maps:
