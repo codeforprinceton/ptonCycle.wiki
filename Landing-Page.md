@@ -12,3 +12,4 @@ For more information about cycling in the town of Princeton, visit:
     * Greater Princeton Area
         * [Zoomify Link](http://www.princetonnj.gov/BPAC/bike_maps/pbike1/)
         * [Greater Princeton Area Bike Map](http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part1.pdf)
+        * [Central Princeton Bike Map] (http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part2.pdf)
