@@ -1,5 +1,4 @@
-### Location information
-* Parking locations nearby
+### Location reporting, information
 * Reporting
     * Parking spot availability (more or less available on certain days/times in a location?)
     * Parking type (covered, bike lockers, etc.)
