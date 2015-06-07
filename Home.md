@@ -2,6 +2,6 @@ Welcome to the ptonCycle wiki!
 
 ## Child Pages:
 * [Potential Projects](https://github.com/codeforprinceton/ptonCycle/wiki/Potential-Projects)
-* [Proposed Info Page](https://github.com/codeforprinceton/ptonCycle/wiki/Proposed-Info-Page)
+* [Home Page (Proposed)](https://github.com/codeforprinceton/ptonCycle/wiki/Home-Page-%28Proposed%29)
 * [Usable Data, Existing Maps](https://github.com/codeforprinceton/ptonCycle/wiki/Usable-Data,-Existing-Maps)
 
