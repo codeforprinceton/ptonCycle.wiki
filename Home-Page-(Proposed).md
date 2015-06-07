@@ -2,6 +2,9 @@
 
 This user-powered project collects rider data to be used in future projects for traffic planning, bike parking opportunities, and bike lane and trail creation.
 
+##Backstory
+ptonCycle allows Princeton area cyclists to map their ride and routes to share with the[Cycle Philly](http://www.cyclephilly.org/#/home) project.
+
 ### Download the App
 To get started mapping with ptonCycle project, download the app **>>here<<**
 
