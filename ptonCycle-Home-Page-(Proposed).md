@@ -1,6 +1,6 @@
-## Welcome to the ptonCycle project!
+## Welcome to CyclePrinceton!
 
-This user-powered project collects rider data to be used in future projects for traffic planning, bike parking opportunities, and bike lane and trail creation.
+We collect information about cycling in Princeton to help us and planning. To be used in future projects for traffic planning, bike parking opportunities, and bike lane and trail creation.
 
 ### Download the App
 To get started mapping with ptonCycle project, download the app **>>here<<**
