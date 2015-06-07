@@ -21,3 +21,4 @@ _More_:
     * [TrailLink: Princeton, New Jersey Trails and Maps](http://www.traillink.com/city/princeton-nj-trails.aspx)
 * [Princeton Cycling](https://princetoncycling.wordpress.com/local-rides/)
 * [MapMyRide > Princeton Cycling Trails](http://www.mapmyride.com/us/princeton-nj/)
+* [MapMyRide > Princeton Junction Cycling Trails Search for Routes](http://www.mapmyride.com/us/princeton-junction-nj/)
