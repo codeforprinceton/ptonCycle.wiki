@@ -10,5 +10,5 @@
 * **name=*** - area name/description (i.e. "PPL bike rack").
 * **covered=*** - parking is protected from the elements.
 * **access=*** - whether the parking is public/private accessible.
-* **bicycle_parking=*** 	Details the type of bicycle parking (e.g. stands, wall loops...).
+* **bicycle_parking=*** 	parking type (i.e. rack, indoor wall anchors, etc.)
 * **surveillance=*** - presence of CCTV in area.
