@@ -1,6 +1,3 @@
-### Route data tagging: "Going to ____."
-* buckets the type of route being mapped (i.e. going to school, the office, etc.)
-
 ### Location information
 * Parking locations nearby
 * Reporting
@@ -10,6 +7,11 @@
     * Road issues (pot holes, obstructed bike lanes, etc.).
     * Pedestrian or traffic volume
     * Bike security advisories (theft reports, CCTV locations, etc.)
+
+---
+
+### Route data tagging: "Going to ____."
+* buckets the type of route being mapped (i.e. going to school, the office, etc.)
 
 ### Route stats for reporting
 * Stats
