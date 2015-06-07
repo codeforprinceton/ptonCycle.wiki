@@ -19,3 +19,5 @@ _More_:
     * [Greater Princeton Bike Map](http://www.princetonnj.gov/BPAC/PrincetonBikeMapWeb_Part1.pdf)
     * [Princeton University Bicycle Map](http://www.princeton.edu/parking/bikemap.html)
     * [TrailLink: Princeton, New Jersey Trails and Maps](http://www.traillink.com/city/princeton-nj-trails.aspx)
+* [Princeton Cycling](https://princetoncycling.wordpress.com/local-rides/)
+* [MapMyRide > Princeton Cycling Trails](http://www.mapmyride.com/us/princeton-nj/)
