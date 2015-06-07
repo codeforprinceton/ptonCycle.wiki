@@ -7,7 +7,7 @@
 * **Bikeable Mercy County Trails**
 
 ## OpenStreetMap > Cycle Map ([link](http://www.openstreetmap.org/#map=15/40.3574/-74.6471&layers=C))
-* name=* - area name/description (i.e. "PPL bike rack").
+* **name=*** - area name/description (i.e. "PPL bike rack").
 * covered=* - parking is protected from the elements.
 * access=* - whether the parking is public/private accessible.
 * bicycle_parking=* 	Details the type of bicycle parking (e.g. stands, wall loops...).
