@@ -1,6 +1,6 @@
 ### Location reporting, information
 * Reporting
-    * Parking spot availability (more or less available on certain days/times in a location?)
+    * Parking spot availability (more/less available certain days/times at location?)
     * Parking type (covered, bike lockers, etc.)
     * Traffic issues
     * Road issues (pot holes, obstructed bike lanes, etc.).
