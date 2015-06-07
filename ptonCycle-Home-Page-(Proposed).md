@@ -16,7 +16,6 @@ To get started mapping with ptonCycle project, download the app **>>here<<**
 
 _More_:
 * Bike Princeton Community [on Wordpress](https://bikeprinceton.wordpress.com/) | [on Facebook](https://www.facebook.com/bikeprinceton)
-* [Princeton Cycling](https://princetoncycling.wordpress.com/local-rides/)
 * [Princeton Bicycle and Pedestrian Advisory Committee](http://www.princetonnj.gov/bicycle.html)
 * [Bike 101: Bicycle Safety Basics](http://www.state.nj.us/transportation/commuter/bike/pdf/BIKEBASI.PDF)
 * More bike maps:
